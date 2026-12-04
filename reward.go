@@ -22,15 +22,15 @@ import (
 	"fmt"
 	"log/slog"
 
-	"github.com/hanzoai/orm"
-	"github.com/zap-proto/zip"
+	"hanzo.ai/orm"
+	"zap-proto.io/zip"
 
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/engine"
-	"github.com/hanzoai/reward/http"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/rule"
-	"github.com/hanzoai/reward/sponsor"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/engine"
+	"hanzo.ai/reward/http"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/rule"
+	"hanzo.ai/reward/sponsor"
 )
 
 // Config is what a host gives the module.

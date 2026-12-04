@@ -7,11 +7,11 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/profile"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/profile"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 func TestAProfileIsPrivateUntilItsOwnerTurnsItOn(t *testing.T) {

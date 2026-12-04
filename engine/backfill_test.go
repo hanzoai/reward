@@ -3,9 +3,9 @@ package engine
 import (
 	"testing"
 
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 func TestBackfillIsIdempotentPerSubjectAndSource(t *testing.T) {

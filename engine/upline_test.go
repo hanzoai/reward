@@ -5,11 +5,11 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 // The upline rig: a program that pays 10%, 5% and 2% up the sponsor chain, a star

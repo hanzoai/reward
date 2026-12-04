@@ -7,7 +7,7 @@
 // and a link that moved would move points already paid.
 package sponsor
 
-import "github.com/hanzoai/orm"
+import "hanzo.ai/orm"
 
 // Kind is the link's kind in the store.
 const Kind = "reward-sponsor"

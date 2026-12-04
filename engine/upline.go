@@ -6,13 +6,13 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
-	"github.com/hanzoai/reward/sponsor"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
+	"hanzo.ai/reward/sponsor"
 )
 
 // maxClimb is how far up the sponsor chain a new link looks for the member it would

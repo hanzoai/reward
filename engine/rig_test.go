@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/orm"
-	ormdb "github.com/hanzoai/orm/db"
+	"hanzo.ai/orm"
+	ormdb "hanzo.ai/orm/db"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/rule"
 )
 
 // The rig: a real store (SQLite through orm, a file per test) and a host credit

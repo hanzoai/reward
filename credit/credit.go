@@ -17,7 +17,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/hanzoai/reward/engine"
+	"hanzo.ai/reward/engine"
 )
 
 // Doer sends one request. *http.Client is one; so is a host's in-process transport.

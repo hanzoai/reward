@@ -10,10 +10,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/rule"
 )
 
 // Kinds in the store.

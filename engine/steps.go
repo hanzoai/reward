@@ -8,11 +8,11 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 // load reads the entity of type T with id, or ErrNotFound.

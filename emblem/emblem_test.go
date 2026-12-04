@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/refuse"
 )
 
 var update = flag.Bool("update", false, "rewrite the golden files")

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/rule"
 )
 
 // seedJSON is the program a fresh store starts with: the owner-approved earn

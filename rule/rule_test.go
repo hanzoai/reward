@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/refuse"
 )
 
 func TestConditionsMatch(t *testing.T) {

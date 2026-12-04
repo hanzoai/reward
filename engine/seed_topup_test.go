@@ -8,10 +8,10 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/rule"
 )
 
 // A program the previous seed made (v0.1.4: five levels, 94 rules, 44 badges, no

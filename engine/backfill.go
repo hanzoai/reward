@@ -6,9 +6,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
 )
 
 // Most rows one Backfill takes. A larger history is sent in several calls; each is

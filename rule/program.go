@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/refuse"
 )
 
 // Kind is the program's kind in the store.
