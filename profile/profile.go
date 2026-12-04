@@ -12,8 +12,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/refuse"
 )
 
 // Kinds in the store.

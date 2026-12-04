@@ -10,12 +10,12 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/orm"
-	ormdb "github.com/hanzoai/orm/db"
+	"hanzo.ai/orm"
+	ormdb "hanzo.ai/orm/db"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/engine"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/engine"
+	"hanzo.ai/reward/rule"
 )
 
 // commerce stands in for commerce's POST /v1/billing/credit: it takes the request

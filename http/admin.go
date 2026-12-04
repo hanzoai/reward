@@ -4,13 +4,13 @@ import (
 	nethttp "net/http"
 	"strings"
 
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/engine"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/engine"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 // header is a program without its rules: the part a program PUT changes.

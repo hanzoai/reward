@@ -6,11 +6,11 @@ import (
 
 	nethttp "net/http"
 
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 
-	"github.com/hanzoai/reward/emblem"
-	"github.com/hanzoai/reward/engine"
-	"github.com/hanzoai/reward/profile"
+	"hanzo.ai/reward/emblem"
+	"hanzo.ai/reward/engine"
+	"hanzo.ai/reward/profile"
 )
 
 // explore lists the active rules the caller has not earned yet, grouped by pillar in

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hanzoai/reward/catalog"
+	"hanzo.ai/reward/catalog"
 )
 
 // Matches reports whether every condition of r holds for e, and if not, which one

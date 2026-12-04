@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/refuse"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/refuse"
+	"hanzo.ai/reward/rule"
 )
 
 // ── claims ──────────────────────────────────────────────────────────────────

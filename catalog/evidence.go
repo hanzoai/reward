@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/refuse"
 )
 
 // Evidence is what staff read to verify a happening that took place on someone

@@ -9,8 +9,8 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/refuse"
 )
 
 // Op compares one event field to a value.

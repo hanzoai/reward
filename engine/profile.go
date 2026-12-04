@@ -6,12 +6,12 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/hanzoai/orm"
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/claim"
-	"github.com/hanzoai/reward/ledger"
-	"github.com/hanzoai/reward/profile"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/orm"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/claim"
+	"hanzo.ai/reward/ledger"
+	"hanzo.ai/reward/profile"
+	"hanzo.ai/reward/rule"
 )
 
 // ErrTaken is a handle someone else holds.

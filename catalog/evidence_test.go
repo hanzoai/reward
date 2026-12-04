@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/refuse"
 )
 
 func checked() *Evidence {

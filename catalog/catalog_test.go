@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/refuse"
 )
 
 func TestCatalogListsEveryEventUnderAPillar(t *testing.T) {

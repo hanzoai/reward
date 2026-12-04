@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/reward/engine"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/engine"
+	"hanzo.ai/reward/rule"
 )
 
 // earn gives alice an approved star (+1, badge) and a backfilled history.

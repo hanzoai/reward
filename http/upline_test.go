@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/authz"
+	"hanzo.ai/authz"
 
-	"github.com/hanzoai/reward/engine"
+	"hanzo.ai/reward/engine"
 )
 
 // link has the platform report that subject signed up through sponsor, and says what

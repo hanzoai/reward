@@ -18,7 +18,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/hanzoai/reward/refuse"
+	"hanzo.ai/reward/refuse"
 )
 
 // Card is what the picture shows.

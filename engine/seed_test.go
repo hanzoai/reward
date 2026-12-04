@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/reward/catalog"
-	"github.com/hanzoai/reward/rule"
+	"hanzo.ai/reward/catalog"
+	"hanzo.ai/reward/rule"
 )
 
 func TestTheSeedCreatesTheProgramOnceAndAdminOwnsItAfter(t *testing.T) {
